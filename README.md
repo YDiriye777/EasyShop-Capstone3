@@ -43,7 +43,20 @@ The repository saves the updated product so the new stock remains in the databas
 See [architecture and future features](docs/architecture.md).
 
 ## Screenshots
-Add screenshots of the running website and API tests after local verification.
+### Shopping cart
+The logged-in user added headphones to the cart.
+
+![Shopping cart with headphones](docs/screenshots/shopping-cart.webp)
+
+### API testing
+Insomnia returned all categories with HTTP 200 and all four checks passed.
+
+![Insomnia categories request](docs/screenshots/categories-api.webp)
+
+## Verification
+- GitHub Actions: 7 automated Java tests passed.
+- Local testing: setup, category management, product bug fixes and shopping cart requests completed in Insomnia (reported passing during the walkthrough).
+- Website: login and adding an item to the shopping cart verified.
 
 ## Notes
 This is a classroom demo. The supplied demo accounts and configuration are
